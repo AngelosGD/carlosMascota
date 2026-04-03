@@ -1,0 +1,32 @@
+{
+  "navidad": {
+    "label": "Navidad",
+    "emoji": "🎄",
+    "color": "#C0392B",
+    "accessory": "santa_hat.glb"
+  },
+  "halloween": {
+    "label": "Halloween",
+    "emoji": "🎃",
+    "color": "#E67E22",
+    "accessory": "pumpkin.glb"
+  },
+  "anio_nuevo": {
+    "label": "Año Nuevo",
+    "emoji": "🎆",
+    "color": "#8E44AD",
+    "accessory": "party_hat.glb"
+  },
+  "dia_estudiante": {
+    "label": "Día del Estudiante",
+    "emoji": "🎓",
+    "color": "#2980B9",
+    "accessory": "graduation_cap.glb"
+  },
+  "carreras": {
+    "label": "Carreras",
+    "emoji": "🏁",
+    "color": "#27AE60",
+    "accessory": "racing_flag.glb"
+  }
+}
